@@ -1,0 +1,166 @@
+{
+  "analysis_id": "analysis_shirt_001",
+  "asset_id": "asset_shirt_front_001",
+  "analysis_version": "1.0.0",
+  "role": "primary_product",
+  "dimensions": {
+    "resolution": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Độ phân giải hữu dụng quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "sharpness": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Độ nét quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "exposure": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Phơi sáng quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "white_balance": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Cân bằng trắng quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "occlusion": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Che khuất quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "crop_safety": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "An toàn crop quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "background_complexity": {
+      "score": 82,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Độ phức tạp nền quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "compression": {
+      "score": 82,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Nén và artifact quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "perspective": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Phối cảnh quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "color_readability": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Khả năng đọc màu quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "logo_readability": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Khả năng đọc logo quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "edge_integrity": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Toàn vẹn biên quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "pose_suitability": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Độ phù hợp tư thế quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    },
+    "reference_consistency": {
+      "score": 92,
+      "confidence": 0.93,
+      "status": "PASS",
+      "evidence": [
+        "Nhất quán tham chiếu quan sát được ở preview 1:1."
+      ],
+      "limitations": []
+    }
+  },
+  "critical_regions": [
+    {
+      "region_id": "neckline",
+      "label": "neckline/collar edge",
+      "bbox": {
+        "x": 0.36,
+        "y": 0.12,
+        "w": 0.28,
+        "h": 0.18
+      },
+      "visibility": "clear",
+      "confidence": 0.96
+    },
+    {
+      "region_id": "hem",
+      "label": "bottom hem",
+      "bbox": {
+        "x": 0.25,
+        "y": 0.72,
+        "w": 0.5,
+        "h": 0.18
+      },
+      "visibility": "clear",
+      "confidence": 0.91
+    }
+  ],
+  "issues": [],
+  "recommended_operations": [
+    "none"
+  ],
+  "overall_score": 91,
+  "readiness": "READY"
+}

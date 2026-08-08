@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/pack-02/schemas/cleaning-plan.schema.json",
+  "title": "CleaningPlan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "plan_id",
+    "asset_id",
+    "source_asset_hash",
+    "plan_version",
+    "operations",
+    "risk_summary",
+    "status",
+    "plan_hash"
+  ],
+  "properties": {
+    "plan_id": {
+      "type": "string"
+    },
+    "asset_id": {
+      "type": "string"
+    },
+    "source_asset_hash": {
+      "type": "string"
+    },
+    "plan_version": {
+      "type": "string"
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "operation_id",
+          "type",
+          "selected",
+          "parameters",
+          "risk",
+          "reason"
+        ],
+        "properties": {
+          "operation_id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "none",
+              "crop",
+              "straighten",
+              "exposure_balance",
+              "white_balance",
+              "background_cleanup",
+              "denoise",
+              "sharpen",
+              "mask",
+              "perspective_correction",
+              "request_reupload"
+            ]
+          },
+          "selected": {
+            "type": "boolean"
+          },
+          "parameters": {
+            "type": "object"
+          },
+          "risk": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH",
+              "UNSUPPORTED"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "expected_benefit": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "risk_summary": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "AWAITING_APPROVAL",
+        "APPROVED",
+        "INVALIDATED",
+        "EXECUTED",
+        "CANCELLED"
+      ]
+    },
+    "plan_hash": {
+      "type": "string"
+    }
+  }
+}

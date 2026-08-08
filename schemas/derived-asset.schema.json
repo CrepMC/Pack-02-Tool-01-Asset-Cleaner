@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/pack-02/schemas/derived-asset.schema.json",
+  "title": "DerivedAsset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "derived_asset_id",
+    "source_asset_id",
+    "source_asset_hash",
+    "approval_id",
+    "operations",
+    "created_at",
+    "media_ref",
+    "validation",
+    "status"
+  ],
+  "properties": {
+    "derived_asset_id": {
+      "type": "string"
+    },
+    "source_asset_id": {
+      "type": "string"
+    },
+    "source_asset_hash": {
+      "type": "string"
+    },
+    "approval_id": {
+      "type": "string"
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "media_ref": {
+      "type": "string"
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "schema",
+        "visual_drift",
+        "critical_drift_count"
+      ],
+      "properties": {
+        "schema": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "visual_drift": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "WARN",
+            "FAIL"
+          ]
+        },
+        "critical_drift_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "CANDIDATE",
+        "APPROVED",
+        "REJECTED",
+        "SUPERSEDED"
+      ]
+    }
+  }
+}

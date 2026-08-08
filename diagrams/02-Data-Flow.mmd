@@ -1,0 +1,14 @@
+flowchart LR
+  A[Raw assets] --> B[Role assignment]
+  B --> C[Non-destructive analysis]
+  C --> D[AssetAnalysis]
+  D --> E{Edit required?}
+  E -- No --> J[AssetReport]
+  E -- Yes --> F[CleaningPlan]
+  F --> G{Explicit user approval}
+  G -- No --> F
+  G -- Yes --> H[Derived asset]
+  H --> I[Post-edit drift validation]
+  I --> J
+  J --> K[Handoff envelope]
+  K --> L[T02 Product DNA]

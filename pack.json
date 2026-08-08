@@ -1,0 +1,18 @@
+{
+  "pack_id": "PACK_02_TOOL_01_ASSET_CLEANER",
+  "pack_version": "1.0.0",
+  "release_date": "2026-08-04",
+  "tool_id": "T01_ASSET_CLEANER",
+  "owned_artifact": "AssetReport",
+  "prompt_count": 3,
+  "depends_on": [
+    "PACK_01_ARCHITECTURE >=1.0.0"
+  ],
+  "next_pack": "PACK_03_TOOL_02_PRODUCT_DNA",
+  "default_policy": "analysis_only_until_explicit_approval",
+  "official_sources_checked": [
+    "Google Flow product/help/changelog",
+    "Google AI structured output docs",
+    "Google Cloud multi-agent architecture"
+  ]
+}

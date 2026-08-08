@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/pack-02/schemas/approval-record.schema.json",
+  "title": "ApprovalRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "approval_id",
+    "plan_id",
+    "plan_hash",
+    "asset_id",
+    "asset_hash",
+    "approved_operation_ids",
+    "approved_at",
+    "approval_action",
+    "status"
+  ],
+  "properties": {
+    "approval_id": {
+      "type": "string"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "plan_hash": {
+      "type": "string"
+    },
+    "asset_id": {
+      "type": "string"
+    },
+    "asset_hash": {
+      "type": "string"
+    },
+    "approved_operation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "approval_action": {
+      "const": "explicit_user_click"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ACTIVE",
+        "CONSUMED",
+        "INVALIDATED",
+        "CANCELLED"
+      ]
+    }
+  }
+}

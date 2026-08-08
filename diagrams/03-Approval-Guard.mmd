@@ -1,0 +1,11 @@
+flowchart TD
+  P[Plan] --> H[Compute plan hash]
+  H --> U[Show exact operations]
+  U --> C{User clicks approve?}
+  C -- No --> X[No edit call]
+  C -- Yes --> V{Asset hash and plan hash still match?}
+  V -- No --> R[Invalidate approval]
+  V -- Yes --> E[Execute selected operations]
+  E --> D[Drift validation]
+  D -->|Fail| Q[Reject derived]
+  D -->|Pass| A[Human review]

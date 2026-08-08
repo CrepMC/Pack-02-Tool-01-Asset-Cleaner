@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/pack-02/schemas/asset-cleaner-config.schema.json",
+  "title": "AssetCleanerConfig",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "analysis_profile",
+    "thresholds",
+    "editing_policy",
+    "capabilities"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "analysis_profile": {
+      "type": "string",
+      "enum": [
+        "fashion_ads_strict",
+        "catalog_balanced",
+        "background_reference",
+        "custom"
+      ]
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "editing_policy": {
+      "type": "string",
+      "enum": [
+        "analysis_only",
+        "approval_required",
+        "deterministic_only"
+      ]
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "available"
+        ],
+        "properties": {
+          "available": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "requires_explicit_approval": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
