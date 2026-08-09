@@ -18,9 +18,9 @@ Pack này cung cấp ba prompt hoàn chỉnh để yêu cầu AI của Google Fl
 
 1. Gửi nguyên văn [prompts/Prompt-01-Foundation-and-UI.md](prompts/Prompt-01-Foundation-and-UI.md) cho Google Flow Tool Maker.
 2. Kiểm tra các acceptance test của Prompt 1.
-3. Gửi `Prompt-02-Analysis-and-Cleaning-Engine.md` để bổ sung domain engine.
+3. Gửi [`Prompt-02-Analysis-and-Cleaning-Engine.md`](./prompts/Prompt-02-Analysis-and-Cleaning-Engine.md) để bổ sung domain engine.
 4. Kiểm tra output JSON và quy tắc không tự sửa ảnh.
-5. Gửi `Prompt-03-Production-Hardening-and-Handoff.md` để hoàn thiện validation, integration, tests và hardening.
+5. Gửi [`Prompt-03-Production-Hardening-and-Handoff.md`](./prompts/Prompt-03-Production-Hardening-and-Handoff.md) để hoàn thiện validation, integration, tests và hardening.
 
 Không gộp ba prompt thành một tin nhắn. Không gửi Prompt 2 trước khi Prompt 1 hoạt động ổn định. Không gửi Prompt 3 khi schema hoặc state machine ở Prompt 2 còn lỗi.
 
