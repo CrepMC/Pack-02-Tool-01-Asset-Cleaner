@@ -26,15 +26,15 @@ Không gộp ba prompt thành một tin nhắn. Không gửi Prompt 2 trước k
 
 ## Cấu trúc pack
 
-- `prompts/`: ba prompt Tool Maker siêu chi tiết.
-- `docs/`: specification theo domain.
-- `schemas/`: JSON Schema 2020-12.
-- `protocol/`: handoff và capability policy.
-- `examples/`: use case và sample data.
-- `checklists/`: kiểm tra build, review và release.
-- `tests/`: test matrix và fixtures.
-- `diagrams/`: sơ đồ Mermaid.
-- `references/`: baseline dự án và nguồn chính thức.
+- [`prompts/`](./prompts/): ba prompt Tool Maker siêu chi tiết.
+- [`docs/`](./docs/): specification theo domain.
+- [`schemas/`](./schemas/): JSON Schema 2020-12.
+- [`protocol/`](./protocol/): handoff và capability policy.
+- [`examples/`](./examples/): use case và sample data.
+- [`checklists/`](./checklists/): kiểm tra build, review và release.
+- [`tests/`](./tests/): test matrix và fixtures.
+- [`diagrams/`](./diagrams/): sơ đồ Mermaid.
+- [`references/`](./references/): baseline dự án và nguồn chính thức.
 
 ## Nguyên tắc bất biến
 
